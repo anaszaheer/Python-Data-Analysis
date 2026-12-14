@@ -4,6 +4,7 @@ group_a = [70, 75, 80, 85, 90]
 group_b = [60, 65, 70, 75, 80]
 
 result = stats.ttest_ind(group_a, group_b)
+stats.ttest_rel
 
 print("Test Statistic: ", result.statistic)
 print("P-Value: ", result.pvalue)
